@@ -47,18 +47,57 @@
         ]
       },
       {
-        "group": " ",
+        "group": "Blog",
         "pages": [
-          "blog/index"
-        ]
-      },
-      {
-        "group": "Articles",
-        "pages": [
-          "blog/how-rabbitpay-works",
-          "blog/partial-payment",
-          "blog/otp-verification",
-          "blog/reduce-rto"
+          "blog",
+          {
+            "group": "Checkout Experience & Optimization",
+            "pages": [
+              "blog/checkout-optimization"
+            ]
+          },
+          {
+            "group": "COD, RTO & Order Verification",
+            "pages": [
+              "blog/cod-rto-verification"
+            ]
+          },
+          {
+            "group": "Payments & Prepaid Growth",
+            "pages": [
+              "blog/payments-prepaid"
+            ]
+          },
+          {
+            "group": "Conversion Rate & Sales Growth",
+            "pages": [
+              "blog/conversion-growth"
+            ]
+          },
+          {
+            "group": "Shopify Store Optimization",
+            "pages": [
+              "blog/shopify-optimization"
+            ]
+          },
+          {
+            "group": "Ecommerce Customer Experience",
+            "pages": [
+              "blog/customer-experience"
+            ]
+          },
+          {
+            "group": "Ecommerce Technology & Security",
+            "pages": [
+              "blog/technology-security"
+            ]
+          },
+          {
+            "group": "Ecommerce Solutions & Comparisons",
+            "pages": [
+              "blog/solutions-comparisons"
+            ]
+          }
         ]
       },
       {
@@ -73,6 +112,26 @@
   "redirects": [
     {
       "source": "/",
+      "destination": "/blog",
+      "permanent": false
+    },
+    {
+      "source": "/blog/how-rabbitpay-works",
+      "destination": "/blog",
+      "permanent": false
+    },
+    {
+      "source": "/blog/partial-payment",
+      "destination": "/blog",
+      "permanent": false
+    },
+    {
+      "source": "/blog/otp-verification",
+      "destination": "/blog",
+      "permanent": false
+    },
+    {
+      "source": "/blog/reduce-rto",
       "destination": "/blog",
       "permanent": false
     }
