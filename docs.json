@@ -53,89 +53,77 @@
       {
         "group": "Blog",
         "pages": [
-          "blog",
+          "index",
           {
             "group": "Checkout Experience & Optimization",
             "pages": [
-              "blog/checkout-optimization"
+              "checkout-optimization"
             ]
           },
           {
             "group": "COD, RTO & Order Verification",
             "pages": [
-              "blog/cod-rto-verification"
+              "cod-rto-verification"
             ]
           },
           {
             "group": "Payments & Prepaid Growth",
             "pages": [
-              "blog/payments-prepaid"
+              "payments-prepaid"
             ]
           },
           {
             "group": "Conversion Rate & Sales Growth",
             "pages": [
-              "blog/conversion-growth"
+              "conversion-growth"
             ]
           },
           {
             "group": "Shopify Store Optimization",
             "pages": [
-              "blog/shopify-optimization"
+              "shopify-optimization"
             ]
           },
           {
             "group": "Ecommerce Customer Experience",
             "pages": [
-              "blog/customer-experience"
+              "customer-experience"
             ]
           },
           {
             "group": "Ecommerce Technology & Security",
             "pages": [
-              "blog/technology-security"
+              "technology-security"
             ]
           },
           {
             "group": "Ecommerce Solutions & Comparisons",
             "pages": [
-              "blog/solutions-comparisons"
+              "solutions-comparisons"
             ]
           }
         ]
-      },
-      {
-        "group": "Hidden",
-        "pages": [
-          "index"
-        ],
-        "hidden": true
       }
     ]
   },
   "redirects": [
     {
-      "source": "/",
+      "source": "/how-rabbitpay-works",
       "destination": "/blog",
       "permanent": false
     },
     {
-      "source": "/blog/how-rabbitpay-works",
+      "source": "/partial-payment",
       "destination": "/blog",
       "permanent": false
     },
     {
-      "source": "/blog/partial-payment",
+      "source": "/otp-verification",
       "destination": "/blog",
       "permanent": false
     },
     {
-      "source": "/blog/otp-verification",
-      "destination": "/blog",
-      "permanent": false
-    },
-    {
-      "source": "/blog/reduce-rto",
+      "source": "/reduce-rto",
       "destination": "/blog",
       "permanent": false
     }
