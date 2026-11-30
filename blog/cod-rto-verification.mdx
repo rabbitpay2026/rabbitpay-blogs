@@ -1,108 +1,43 @@
 ---
-title: "COD, RTO & Order Verification: Guides for Shopify Merchants"
+title: "COD, RTO & Order Verification Guides"
 sidebarTitle: "Overview"
 description: "Managing Cash on Delivery: confirming orders, verifying buyers with OTP, handling NDRs and high-risk pincodes, comparing COD with prepaid, and bringing down return-to-origin."
 mode: "custom"
 hideFooterPagination: true
+noindex: true
 keywords: ["cod management","rto reduction","ndr management","cod order confirmation","otp verification","fake cod orders"]
 ---
+
+import BlogCategoryNav from "/snippets/blog-category-nav.mdx";
+import BlogFooter from "/snippets/blog-footer.mdx";
+
+{/* noindex stays until this category lists its first article. Then remove it and add the Articles section (see README.md). */}
 
 <div className="mx-auto w-full max-w-[1200px] px-5 pb-24 md:px-6">
   <a href="/blog" className="mt-10 inline-block text-[15px] font-medium text-gray-900 no-underline hover:text-[#196BF5] dark:text-white">← All categories</a>
 
-  <header className="max-w-3xl pt-6">
+  <div className="max-w-3xl pt-6">
     <p className="m-0 text-[11px] font-semibold uppercase tracking-[0.14em]" style={{ color: "#E8590C" }}>Category 02</p>
     <h1 className="mt-3 text-[32px] font-bold leading-[1.15] tracking-tight text-gray-900 md:text-[38px] dark:text-white">COD, RTO & Order Verification</h1>
     <p className="mt-4 text-base leading-relaxed text-gray-500 dark:text-gray-400">Managing Cash on Delivery: confirming orders, verifying buyers with OTP, handling NDRs and high-risk pincodes, comparing COD with prepaid, and bringing down return-to-origin.</p>
-  </header>
+  </div>
 
-  <BlogTabs active="cod-rto-verification" />
+  <BlogCategoryNav />
 
   <section aria-labelledby="topics" className="pt-10">
     <h2 id="topics" className="m-0 text-[11px] font-semibold uppercase tracking-[0.12em] text-gray-500 dark:text-gray-400">Topics in this category</h2>
-    <ul className="m-0 mt-4 flex list-none flex-wrap gap-2 p-0">
-      <li className="m-0 rounded-md border border-gray-200 bg-gray-50 px-3 py-1.5 text-[13px] font-medium text-gray-700 dark:border-white/10 dark:bg-white/5 dark:text-gray-300">COD Management</li>
-      <li className="m-0 rounded-md border border-gray-200 bg-gray-50 px-3 py-1.5 text-[13px] font-medium text-gray-700 dark:border-white/10 dark:bg-white/5 dark:text-gray-300">RTO Management</li>
-      <li className="m-0 rounded-md border border-gray-200 bg-gray-50 px-3 py-1.5 text-[13px] font-medium text-gray-700 dark:border-white/10 dark:bg-white/5 dark:text-gray-300">RTO Reduction</li>
-      <li className="m-0 rounded-md border border-gray-200 bg-gray-50 px-3 py-1.5 text-[13px] font-medium text-gray-700 dark:border-white/10 dark:bg-white/5 dark:text-gray-300">NDR Management</li>
-      <li className="m-0 rounded-md border border-gray-200 bg-gray-50 px-3 py-1.5 text-[13px] font-medium text-gray-700 dark:border-white/10 dark:bg-white/5 dark:text-gray-300">OTP Verification</li>
-      <li className="m-0 rounded-md border border-gray-200 bg-gray-50 px-3 py-1.5 text-[13px] font-medium text-gray-700 dark:border-white/10 dark:bg-white/5 dark:text-gray-300">Fake COD Orders</li>
-      <li className="m-0 rounded-md border border-gray-200 bg-gray-50 px-3 py-1.5 text-[13px] font-medium text-gray-700 dark:border-white/10 dark:bg-white/5 dark:text-gray-300">COD Order Confirmation</li>
-      <li className="m-0 rounded-md border border-gray-200 bg-gray-50 px-3 py-1.5 text-[13px] font-medium text-gray-700 dark:border-white/10 dark:bg-white/5 dark:text-gray-300">High-Risk Pincodes</li>
-      <li className="m-0 rounded-md border border-gray-200 bg-gray-50 px-3 py-1.5 text-[13px] font-medium text-gray-700 dark:border-white/10 dark:bg-white/5 dark:text-gray-300">COD vs Prepaid</li>
+    <ul className="mt-4 grid list-disc grid-cols-1 gap-x-8 gap-y-1.5 pl-5 text-[15px] text-gray-700 sm:grid-cols-2 lg:grid-cols-3 dark:text-gray-300">
+      <li>COD Management</li>
+      <li>RTO Management</li>
+      <li>RTO Reduction</li>
+      <li>NDR Management</li>
+      <li>OTP Verification</li>
+      <li>Fake COD Orders</li>
+      <li>COD Order Confirmation</li>
+      <li>High-Risk Pincodes</li>
+      <li>COD vs Prepaid</li>
     </ul>
-  </section>
-
-  <section aria-labelledby="articles" className="pt-12">
-    <h2 id="articles" className="m-0 text-[11px] font-semibold uppercase tracking-[0.12em] text-gray-500 dark:text-gray-400">Articles</h2>
-    <div className="mt-5 grid grid-cols-1 gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-    </div>
-    <p className="mt-2 rounded-lg border border-dashed border-gray-200 px-5 py-6 text-sm text-gray-500 dark:border-white/10 dark:text-gray-400">Articles in this category will be listed here as they are published. Meanwhile, browse the <a href="/blog" className="text-[#196BF5] no-underline">other categories</a>.</p>
   </section>
 
   <BlogFooter />
 </div>
-
-export const BlogTabs = ({ active }) => {
-  const tabs = [
-    { key: 'all', label: 'All categories', href: '/blog' },
-    { key: "checkout-optimization", label: "Checkout", href: "/blog/checkout-optimization" },
-    { key: "cod-rto-verification", label: "COD & RTO", href: "/blog/cod-rto-verification" },
-    { key: "payments-prepaid", label: "Payments", href: "/blog/payments-prepaid" },
-    { key: "conversion-growth", label: "Conversion", href: "/blog/conversion-growth" },
-    { key: "shopify-optimization", label: "Shopify", href: "/blog/shopify-optimization" },
-    { key: "customer-experience", label: "Customer Experience", href: "/blog/customer-experience" },
-    { key: "technology-security", label: "Tech & Security", href: "/blog/technology-security" },
-    { key: "solutions-comparisons", label: "Comparisons", href: "/blog/solutions-comparisons" },
-  ];
-  return (
-    <nav aria-label="Blog categories" className="mt-10 overflow-x-auto border-b border-gray-200 dark:border-white/10">
-      <ul className="m-0 flex min-w-max list-none gap-6 p-0">
-        {tabs.map((t) => (
-          <li key={t.key} className="m-0 p-0">
-            <a
-              href={t.href}
-              aria-current={t.key === active ? 'page' : undefined}
-              className={t.key === active
-                ? "-mb-px block whitespace-nowrap border-b-2 border-[#196BF5] pb-3 text-sm font-semibold text-gray-900 no-underline dark:text-white"
-                : "-mb-px block whitespace-nowrap border-b-2 border-transparent pb-3 text-sm font-medium text-gray-500 no-underline hover:text-gray-900 dark:text-gray-400 dark:hover:text-white"}
-            >
-              {t.label}
-            </a>
-          </li>
-        ))}
-      </ul>
-    </nav>
-  );
-};
-
-export const BlogFooter = () => (
-  <footer className="mt-24 border-t border-gray-200 pt-10 dark:border-white/10">
-    <div className="flex flex-wrap justify-between gap-12">
-      <div className="max-w-xs">
-        <p className="m-0 text-[15px] font-bold text-gray-900 dark:text-white">RabbitPay Blog</p>
-        <p className="mt-2 text-[13px] leading-relaxed text-gray-500 dark:text-gray-400">Checkout, COD and conversion guides for Shopify merchants.</p>
-      </div>
-      <div className="flex flex-wrap gap-14">
-        <div className="flex min-w-[220px] flex-col gap-2.5">
-          <p className="m-0 mb-0.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-gray-500 dark:text-gray-400">Categories</p>
-          <a href="/blog/checkout-optimization" className="text-[13px] text-gray-900 no-underline hover:text-[#196BF5] dark:text-gray-100">Checkout Experience & Optimization</a>
-          <a href="/blog/cod-rto-verification" className="text-[13px] text-gray-900 no-underline hover:text-[#196BF5] dark:text-gray-100">COD, RTO & Order Verification</a>
-          <a href="/blog/payments-prepaid" className="text-[13px] text-gray-900 no-underline hover:text-[#196BF5] dark:text-gray-100">Payments & Prepaid Growth</a>
-          <a href="/blog/conversion-growth" className="text-[13px] text-gray-900 no-underline hover:text-[#196BF5] dark:text-gray-100">Conversion Rate & Sales Growth</a>
-          <a href="/blog/shopify-optimization" className="text-[13px] text-gray-900 no-underline hover:text-[#196BF5] dark:text-gray-100">Shopify Store Optimization</a>
-          <a href="/blog/customer-experience" className="text-[13px] text-gray-900 no-underline hover:text-[#196BF5] dark:text-gray-100">Ecommerce Customer Experience</a>
-          <a href="/blog/technology-security" className="text-[13px] text-gray-900 no-underline hover:text-[#196BF5] dark:text-gray-100">Ecommerce Technology & Security</a>
-          <a href="/blog/solutions-comparisons" className="text-[13px] text-gray-900 no-underline hover:text-[#196BF5] dark:text-gray-100">Ecommerce Solutions & Comparisons</a>
-        </div>
-        <div className="flex min-w-[160px] flex-col gap-2.5">
-          <p className="m-0 mb-0.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-gray-500 dark:text-gray-400">RabbitPay</p>
-          <a href="/blog" className="text-[13px] text-gray-900 no-underline hover:text-[#196BF5] dark:text-gray-100">All categories</a>
-          <a href="/help/getting-started" className="text-[13px] text-gray-900 no-underline hover:text-[#196BF5] dark:text-gray-100">Help Center</a>
-          <a href="https://rabbitpay.ai/" className="text-[13px] text-gray-900 no-underline hover:text-[#196BF5] dark:text-gray-100">rabbitpay.ai</a>
-        </div>
-      </div>
-    </div>
-    <p className="mt-10 border-t border-gray-200 pt-5 text-xs text-gray-500 dark:border-white/10 dark:text-gray-400">© 2026 RabbitPay</p>
-  </footer>
-);

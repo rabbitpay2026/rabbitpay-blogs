@@ -135,5 +135,11 @@
       "destination": "/blog",
       "permanent": false
     }
-  ]
+  ],
+  "seo": {
+    "organization": {
+      "name": "RabbitPay",
+      "url": "https://rabbitpay.ai"
+    }
+  }
 }
