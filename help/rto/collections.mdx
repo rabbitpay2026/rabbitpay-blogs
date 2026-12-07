@@ -8,6 +8,9 @@ keywords:
   - "collection rules"
   - "hide for selected"
   - "disable cod for collection"
+  - "cod fee for collection"
+  - "different cod fee per collection"
+  - "two cod rules"
 ---
 
 The **Collections** section works like product restrictions, but uses your Shopify collections, so new products in a collection are covered automatically.
@@ -66,3 +69,43 @@ Yes. A cart must pass **both**: the **Applies to** (products) check and the **Co
 ### Can I exclude a collection and still use a cart-value limit on the same rule?
 
 Yes. All conditions on a rule apply together. For example, a COD rule with **Hide for selected** (your premium collection) and **Max cart total** 2999 shows COD only when the cart has nothing from that collection **and** is ₹2,999 or less.
+
+### How do I charge a COD fee only for some collections, and free COD for everything else?
+
+Use **two COD rules** that never match the same cart. Checkout shows only one COD option, taken from the **first** COD rule (from the top) whose conditions match, so if both rules match, the one higher in the list wins and the other fee is never seen.
+
+Example: a ₹30 COD fee for collections A, B and C, and free COD for every other product.
+
+| Rule | COD fee | Collections | Match any product in cart |
+| --- | --- | --- | --- |
+| **COD with fee** | Fixed amount ₹30 | **Only selected**: A, B, C | **On** |
+| **Cash on delivery** (free) | 0 | **Hide for selected**: A, B, C (plus any collections where COD should be off) | Off |
+
+1. In **RTO Suite**, create or edit the fee rule: **Amount type** COD, **COD fee** Fixed amount 30, **Collections → Only selected**, select A, B and C, and tick **Show this rule if any product in the cart matches**.
+2. Edit the free COD rule: **Collections → Hide for selected** and add A, B and C. Keep any collection IDs already there.
+3. Save both and test in a fresh checkout tab.
+
+What shoppers get:
+
+| Cart | COD shown |
+| --- | --- |
+| Only products outside A, B, C | Free COD |
+| Only products from A, B, C | COD + ₹30 |
+| A mix of both | COD + ₹30 (because **Match any product** is on) |
+
+<Note>
+  Step 2 is what makes this work in any rule order. Without it, both rules match a product from A, B or C, and whichever rule is higher in the list decides the fee. Step 1's **Match any product** matters for mixed carts: without it, a mixed cart hides the fee rule (not every product is in A, B, C) **and** the free rule (one product is in A, B, C), so the shopper gets no COD at all.
+</Note>
+
+### Why is the COD fee not showing for a product in my collection?
+
+Work through these in order:
+
+1. **Another COD rule matches first.** Only the first matching COD rule is used. If a free COD rule is above the fee rule and doesn't hide the fee collections, it wins. Add the fee collections to the free rule's **Hide for selected** (see above).
+2. **The product isn't actually in the collection.** A heading in your store's menu is not always a collection that contains the products. Menus often group per-model collections (e.g. "Durable cases" → one collection per phone model) under a heading that links elsewhere, and the collection with the heading's name can be empty. In Shopify admin, open the product and check **Collections** on the right, or open the collection and check its product count. Either add the products to the collection (an automated condition such as _Title contains "Durable"_ keeps new products covered) or select the collections the products are really in.
+3. **A recent change hasn't reached checkout yet.** Collection membership is cached for about 10 minutes. Wait, then test in a fresh checkout tab.
+4. **Mixed cart.** With **Only selected** and **Match any product** off, every cart product must be in the selected collections.
+
+### Why does a product get the COD fee when it shouldn't?
+
+The product is in one of the fee rule's collections, often through an automated collection whose condition (title, tag, type) catches more products than intended. Open the product in Shopify admin, check its **Collections**, and either tighten the automated collection's condition or remove the product from it. No change is needed in RabbitPay.
